@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <style>
+    :root { color-scheme: dark; }
+    body { width: 320px; margin: 0; padding: 14px; background: #16181d; color: #e6e6e6;
+           font: 13px/1.55 "Microsoft YaHei", system-ui, sans-serif; }
+    h1 { margin: 0 0 10px; font-size: 15px; font-weight: 600; }
+    dl { margin: 0 0 12px; display: grid; grid-template-columns: 74px 1fr; gap: 3px 8px;
+         font: 12px/1.6 Consolas, monospace; color: #9fb3c8; }
+    dt { color: #6b7c90; }
+    dd { margin: 0; color: #d6e4f0; }
+    button { width: 100%; padding: 9px 0; border: 0; border-radius: 6px; cursor: pointer;
+             background: #2f7cf6; color: #fff; font-size: 13px; font-weight: 600; }
+    button:disabled { background: #34435a; color: #8fa3bb; cursor: default; }
+    #log { margin-top: 10px; min-height: 18px; font: 12px/1.6 Consolas, monospace; color: #7ee2a8;
+           white-space: pre-wrap; word-break: break-all; }
+    #log.err { color: #ff9f9f; }
+    .hint { margin-top: 10px; font-size: 11px; color: #5f7086; }
+  </style>
+</head>
+<body>
+  <h1>智慧树学习助手</h1>
+  <dl>
+    <dt>视频时长</dt><dd id="videoSec">—</dd>
+    <dt>当前已学</dt><dd id="cur">—</dd>
+    <dt>本次目标</dt><dd id="target">—</dd>
+    <dt>视频 ID</dt><dd id="vid">—</dd>
+  </dl>
+  <button id="fill" disabled>读取中…</button>
+  <div id="log"></div>
+  <div class="hint">提交后页面会自动刷新；结果显示在网页右上角浮层。</div>
+  <script src="popup.js"></script>
+</body>
+</html>

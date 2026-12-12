@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "智慧树学习助手",
+  "version": "1.0.0",
+  "description": "在 studStudy 视频页一键补齐本节课学习时长：读取视频总长 -> 提交 -> 自动刷新。",
+  "minimum_chrome_version": "111",
+  "permissions": ["scripting", "activeTab"],
+  "host_permissions": ["https://studyvideoh5.zhihuishu.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "智慧树学习助手"
+  }
+}
